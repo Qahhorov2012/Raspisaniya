@@ -1,0 +1,19 @@
+   table {
+            width: 90%; /* Jadvalning kengligi */
+            margin: 20px auto; /* Sahifaning ortasiga joylashtiradi */
+            border-collapse: collapse; /* Chiziqlarni birlashtirish */
+            height: 400px;
+        }
+
+        th, td {
+            border: 1px solid green; /* Chegaralar */
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #f2f2f2; /* Sarlavha fon rangi */
+        }
+  th:hover, td:hover {
+            background-color: yellow; /* Sichqoncha ustiga borganda sariq bo‘ladi */
+        }
